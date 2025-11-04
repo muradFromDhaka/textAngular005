@@ -1,0 +1,61 @@
+<div class="container mt-5">
+  <form [formGroup]="product" (ngSubmit)="save()" class="product-form card p-4 shadow-sm">
+    <h3 class="text-center mb-4">Add New Product</h3>
+
+    <!-- Name -->
+    <div class="mb-3">
+      <label for="name" class="form-label">Product Name</label>
+      <input type="text" class="form-control" formControlName="name" placeholder="Enter product name" />
+      <div class="text-danger" *ngIf="product.get('name')?.touched && product.get('name')?.invalid">
+        <small *ngIf="product.get('name')?.errors?.['required']">Name is required</small>
+        <small *ngIf="product.get('name')?.errors?.['minlength']">At least 4 characters required</small>
+      </div>
+    </div>
+
+    <!-- Price -->
+    <div class="mb-3">
+      <label for="price" class="form-label">Price</label>
+      <input type="number" class="form-control" formControlName="price" placeholder="Enter price" />
+      <div class="text-danger" *ngIf="product.get('price')?.touched && product.get('price')?.invalid">
+        <small *ngIf="product.get('price')?.errors?.['required']">Price is required</small>
+        <small *ngIf="product.get('price')?.errors?.['min']">Price must be greater than 0</small>
+      </div>
+    </div>
+
+    <!-- Category -->
+    <div class="mb-3">
+      <label for="category" class="form-label">Category</label>
+      <select class="form-select" formControlName="category">
+        <option value="" disabled>Select category</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Accessories">Accessories</option>
+        <option value="Fashion">Fashion</option>
+        <option value="Home">Home</option>
+      </select>
+      <div class="text-danger" *ngIf="product.get('category')?.touched && product.get('category')?.invalid">
+        Category is required
+      </div>
+    </div>
+
+    <!-- Image -->
+    <div class="mb-3">
+      <label for="image" class="form-label">Image URL</label>
+      <input type="text" class="form-control" formControlName="image" placeholder="Enter image URL" />
+      <div class="text-danger" *ngIf="product.get('image')?.touched && product.get('image')?.invalid">
+        Image URL is required
+      </div>
+    </div>
+
+     <!-- Image view -->
+    <div class="mb-3">
+      <label for="image" class="form-label">Image view</label>
+      <img [src] = 'product.value.image' alt="" height="200px" width="250">
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100 mt-3">
+      <i class="bi bi-plus-circle"></i> Submit
+    </button>
+    <button routerLink="/products/list" style="text-align: center; background: rebeccapurple;">Cancel</button>
+  </form>
+  
+</div>

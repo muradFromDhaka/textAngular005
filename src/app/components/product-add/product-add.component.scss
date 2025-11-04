@@ -1,0 +1,24 @@
+.product-form {
+  max-width: 500px;
+  margin: auto;
+  border-radius: 8px;
+  background-color: #ffffff;
+
+  h3 {
+    color: #0d6efd;
+  }
+
+  input.ng-invalid.ng-touched,
+  select.ng-invalid.ng-touched {
+    border-color: #dc3545;
+  }
+
+  button {
+    font-weight: 500;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: darken(#0d6efd, 5%);
+    }
+  }
+}

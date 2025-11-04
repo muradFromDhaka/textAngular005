@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "id": "3",
+      "name": "Ultra HD Monitor",
+      "price": 15999,
+      "category": "Display",
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+    },
+    {
+      "id": "4",
+      "name": "laptop",
+      "price": 15555,
+      "category": "Electronics",
+      "image": "https://images.pexels.com/photos/538969/pexels-photo-538969.jpeg?cs=srgb&dl=computer-laptop-technology-538969.jpg&fm=jpg"
+    },
+    {
+      "id": "5",
+      "name": "laptop",
+      "price": 214445,
+      "category": "Electronics",
+      "image": "https://images.pexels.com/photos/538969/pexels-photo-538969.jpeg?cs=srgb&dl=computer-laptop-technology-538969.jpg&fm=jpg"
+    },
+    {
+      "id": "c232",
+      "name": "bird",
+      "price": 1000,
+      "category": "Fashion",
+      "image": "https://i.pinimg.com/736x/18/8b/8f/188b8f0d8c088035f73f8c1a27f7ba8d.jpg"
+    },
+    {
+      "id": "9e2d",
+      "name": "beautiful bird",
+      "price": 1253,
+      "category": "Fashion",
+      "image": "https://i.pinimg.com/originals/d2/7e/2b/d27e2b128d2a58b8ed64ec258787a75e.jpg"
+    },
+    {
+      "name": "beautiful Bird",
+      "price": 1200,
+      "category": "Fashion",
+      "image": "https://tse4.mm.bing.net/th/id/OIP.tyx5D9jIrrRK0xvI8AHmRAAAAA?w=417&h=626&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "id": "a810"
+    }
+  ]
+}
